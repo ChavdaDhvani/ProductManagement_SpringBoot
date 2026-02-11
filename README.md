@@ -5,7 +5,7 @@ A Spring Boot application to manage products with CRUD functionality.
 ## Features
 - Add, update, view, and delete products
 - Basic backend implementation using Spring Boot
-- Connects to a database for product storage
+- Connects to database for product storage
 
 ## Technologies Used
 - Java
